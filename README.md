@@ -735,6 +735,3 @@ See `THIRD_PARTY_NOTICES.md` in the integrated repository for attribution detail
 
 > **ATLAS does not ask only “What is your job title?”**  
 > It asks **“What capabilities can your evidence demonstrate, what can you grow into, and where inside the organization can those capabilities create value?”**
-
-#   A T L A S  
- 
