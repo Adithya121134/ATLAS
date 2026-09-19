@@ -1,0 +1,6 @@
+{
+  "name": "Employee Portal - Talent Discovery & Career Intelligence",
+  "description": "Evidence-based employee portal for internal talent discovery and career intelligence, featuring an enterprise course-grounded AI Skill Validation Lab and adaptive mock interview system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,66 @@
+import { OrgRole } from '../agentTypes';
+
+// Static internal-mobility role catalog used for deterministic role matching.
+// In a production system this would come from an HRIS / ATS integration.
+export const ORG_ROLES: OrgRole[] = [
+  {
+    roleId: 'role-ml-engineer',
+    title: 'Machine Learning Engineer',
+    department: 'AI & Data',
+    level: 'Mid-Senior',
+    description: 'Builds and productionizes ML models, pipelines, and inference services.',
+    requiredSkills: ['Python', 'Machine Learning', 'Data Pipelines'],
+    preferredSkills: ['Docker', 'AWS', 'MLOps', 'Distributed Systems', 'Model Deployment'],
+    aliases: ['ml engineer', 'ml eng', 'machine learning engineer'],
+  },
+  {
+    roleId: 'role-data-scientist',
+    title: 'Data Scientist',
+    department: 'AI & Data',
+    level: 'Mid-Senior',
+    description: 'Analyzes data and builds statistical/ML models to drive business decisions.',
+    requiredSkills: ['Python', 'Machine Learning', 'Statistics'],
+    preferredSkills: ['Data Pipelines', 'SQL', 'Experimentation'],
+    aliases: ['data scientist', 'ds'],
+  },
+  {
+    roleId: 'role-cloud-architect',
+    title: 'Cloud Solutions Architect',
+    department: 'Platform Engineering',
+    level: 'Senior',
+    description: 'Designs and governs cloud infrastructure and migration strategy.',
+    requiredSkills: ['AWS', 'Cloud Architecture'],
+    preferredSkills: ['Docker', 'Kubernetes', 'Distributed Systems', 'Cost Optimization'],
+    aliases: ['cloud architect'],
+  },
+  {
+    roleId: 'role-devops-engineer',
+    title: 'DevOps / Site Reliability Engineer',
+    department: 'Platform Engineering',
+    level: 'Mid-Senior',
+    description: 'Owns CI/CD, infrastructure automation, and production reliability.',
+    requiredSkills: ['Docker', 'Cloud Architecture'],
+    preferredSkills: ['AWS', 'Kubernetes', 'Terraform', 'Distributed Systems'],
+    aliases: ['devops engineer', 'devops', 'sre', 'site reliability engineer'],
+  },
+  {
+    roleId: 'role-backend-engineer',
+    title: 'Backend Software Engineer',
+    department: 'Engineering',
+    level: 'Mid-Level',
+    description: 'Builds and scales backend services and APIs.',
+    requiredSkills: ['Python', 'Data Pipelines'],
+    preferredSkills: ['AWS', 'Distributed Systems', 'Docker'],
+    aliases: ['backend engineer', 'backend developer'],
+  },
+  {
+    roleId: 'role-engineering-manager',
+    title: 'Engineering Manager',
+    department: 'Engineering',
+    level: 'Senior',
+    description: 'Leads engineering teams and coordinates cross-functional delivery.',
+    requiredSkills: ['Team Leadership', 'Cross-Functional Technical Communication'],
+    preferredSkills: ['Cloud Architecture', 'Stakeholder Alignment', 'Mentoring'],
+    aliases: ['engineering manager', 'em'],
+  },
+];
